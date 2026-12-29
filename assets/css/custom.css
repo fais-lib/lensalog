@@ -1,0 +1,125 @@
+@import url('https://googleapis.com');
+
+:root {
+    --bs-body-font-family: 'Space Grotesk', sans-serif;
+    --bs-font-monospace: 'JetBrains Mono', monospace;
+    --bs-body-bg: #0b1120;
+    --bs-body-color: #f8fafc;
+    --bs-primary: #f59e0b;
+    --bs-primary-rgb: 245, 158, 11;
+    --bs-border-color: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    background: radial-gradient(circle at 85% 10%, #1e293b 0%, #0b1120 55%);
+    min-height: 100vh;
+}
+
+/* Custom Glass Card + Animasi Gerak */
+.studio-card {
+    background: rgba(30, 41, 59, 0.65);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), 
+                box-shadow 0.35s ease, 
+                border-color 0.35s ease;
+}
+
+/* Fix Tampilan Modal agar Solid & Tidak Tembus Teks Belakang */
+.modal-content.studio-card {
+    background: #131c31;
+    border: 1px solid rgba(245, 158, 11, 0.25);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.75);
+}
+
+.modal-backdrop.show {
+    opacity: 0.75;
+}
+
+/* Khusus kotak statistik yang melayang saat disentuh kursor */
+.stat-card {
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card:hover {
+    transform: translateY(-7px) scale(1.015);
+    border-color: rgba(245, 158, 11, 0.45);
+    box-shadow: 0 25px 45px rgba(245, 158, 11, 0.12);
+}
+
+/* Animasi baris tabel sedikit bergeser saat di-hover */
+.table-studio tbody tr {
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.table-studio tbody tr:hover {
+    transform: translateX(4px);
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* Custom Button Primary */
+.btn-primary {
+    --bs-btn-bg: #f59e0b;
+    --bs-btn-border-color: #f59e0b;
+    --bs-btn-color: #0f172a;
+    --bs-btn-hover-bg: #fbbf24;
+    --bs-btn-hover-border-color: #fbbf24;
+    --bs-btn-hover-color: #0f172a;
+    font-weight: 700;
+    border-radius: 12px;
+    padding: 0.6rem 1.25rem;
+    transition: all 0.25s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
+}
+
+/* Form & Search Inputs */
+.form-control, .form-select {
+    background-color: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #f8fafc;
+    border-radius: 12px;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: rgba(15, 23, 42, 0.95);
+    border-color: #f59e0b;
+    color: #fff;
+    box-shadow: 0 0 0 0.25rem rgba(245, 158, 11, 0.2);
+}
+
+/* Custom Table */
+.table-studio {
+    --bs-table-bg: transparent;
+    --bs-table-color: #e2e8f0;
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.table-studio th {
+    color: #94a3b8;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Custom Nav Pills untuk Tab Inventaris vs Riwayat */
+.nav-pills .nav-link {
+    color: #94a3b8;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #f59e0b;
+    color: #0f172a;
+}
