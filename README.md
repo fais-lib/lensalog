@@ -1,3 +1,5 @@
+![gambar](assets/images/Screenshot%202026-12-31%20155424.png)
+
 # LensaLog — Studio Gear & Asset Tracker
 
 **LensaLog** adalah aplikasi web manajemen inventaris dan sirkulasi peralatan produksi kreatif (Kamera, Lensa, Audio, dan Lighting). Aplikasi ini dibangun menggunakan **PHP Native (Procedural MySQLi)**, **MySQL/MariaDB**, dan **Bootstrap 5.3 Lokal** yang dikustomisasi menggunakan CSS Variables untuk menghadirkan antarmuka *dark-slate & amber glassmorphism* tanpa ketergantungan CDN.
